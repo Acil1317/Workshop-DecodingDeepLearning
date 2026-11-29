@@ -234,7 +234,7 @@ Ketentuan protokol:
 
 bash
 git clone https://github.com/Acil1317/Workshop-DecodingDeepLearning.git
-cd NAMA-REPO
+cd Workshop-DecodingDeepLearning
 
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
