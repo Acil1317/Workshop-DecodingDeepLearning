@@ -233,7 +233,7 @@ Ketentuan protokol:
 ### Lingkungan lokal
 
 bash
-git clone https://github.com/USERNAME/NAMA-REPO.git
+git clone https://github.com/Acil1317/Workshop-DecodingDeepLearning.git
 cd NAMA-REPO
 
 python -m venv .venv
